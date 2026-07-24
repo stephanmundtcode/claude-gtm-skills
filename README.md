@@ -26,18 +26,18 @@ Clay-Tables direkt lesen und befüllen kann.
 
 | Skill | Was er macht |
 |---|---|
-| `personalization-writer` | Personalisierte Erstzeilen, die nicht nach KI klingen |
 | `company-research-agent` | Tiefes Company-Research zu einem Zielaccount |
-| `objection-handler` | Antwortvorschläge auf typische Einwände in Replies |
-| `account-brief-generator` | Ein One-Pager pro Account, vor dem Call |
-| `buying-signal-detector` | Findet und bewertet Kaufsignale |
-| `competitor-analyzer` | Analysiert Wettbewerber und leitet Differenzierung ab |
-| `icp-scorer` | Scored Leads gegen euer ICP, mit Begründung |
-| `email-sequence-writer` | Schreibt komplette Cold-Email-Sequenzen |
 | `linkedin-profile-analyzer` | Liest ein LinkedIn-Profil auf Hooks und Angle |
 | `job-posting-analyzer` | Macht aus Stellenanzeigen Outreach-Signale |
-| `technographic-qualifier` | Qualifiziert Accounts über ihren Tech-Stack |
 | `news-signal-synthesizer` | Verdichtet News zu einem Account in einen Angle |
+| `technographic-qualifier` | Qualifiziert Accounts über ihren Tech-Stack |
+| `icp-scorer` | Scored Leads gegen euer ICP, mit Begründung |
+| `buying-signal-detector` | Findet und bewertet Kaufsignale |
+| `competitor-analyzer` | Analysiert Wettbewerber und leitet Differenzierung ab |
+| `personalization-writer` | Personalisierte Erstzeilen, die nicht nach KI klingen |
+| `email-sequence-writer` | Schreibt komplette Cold-Email-Sequenzen |
+| `objection-handler` | Antwortvorschläge auf typische Einwände in Replies |
+| `account-brief-generator` | Ein One-Pager pro Account, vor dem Call |
 
 ## Von wem
 
