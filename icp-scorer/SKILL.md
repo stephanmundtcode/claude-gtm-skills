@@ -1,6 +1,6 @@
 ---
 name: icp-scorer
-description: Scored Leads oder Accounts gegen eine ICP-Definition (Kriterien, Gewichtung, 0-100, Tier A/B/C) mit nachvollziehbarer Begründung. Nutzen, wenn eine Liste priorisiert oder ein einzelner Lead qualifiziert werden soll.
+description: Scored Leads oder Accounts gegen eine ICP-Definition (Kriterien, Gewichtung, 0-100, Tier A/B/C/D) mit nachvollziehbarer Begründung. Nutzen, wenn eine Liste priorisiert oder ein einzelner Lead qualifiziert werden soll.
 ---
 
 # ICP Scorer
