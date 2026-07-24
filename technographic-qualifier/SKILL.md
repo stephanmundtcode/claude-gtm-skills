@@ -6,10 +6,7 @@ description: Ermittelt den Tech-Stack eines Accounts (Website, Stellenanzeigen, 
 # Technographic Qualifier
 
 Beantwortet die Frage "Welche Tools nutzt dieser Account?" mit Belegen und
-macht daraus eine klare Qualifizierungs-Entscheidung. Technographics sind
-eines der härtesten Qualifizierungs-Kriterien überhaupt: Ob eine Firma ein
-bestimmtes Tool einsetzt, ist meist objektiv feststellbar, und die Antwort
-entscheidet oft allein, ob ein Angebot überhaupt passt.
+macht daraus eine klare Qualifizierungs-Entscheidung.
 
 ## Input
 
