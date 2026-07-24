@@ -45,7 +45,3 @@ Gebaut von Stephan Mundt, Founder's Associate bei
 [Arvana](https://arvana.io) · Signal-Based Outbound und Paid Ads für B2B im DACH-Raum.
 Wir steuern unsere gesamte Agentur aus Claude Code heraus. Fragen oder Feedback? Meldet euch
 auf LinkedIn, oder öffnet ein Issue hier im Repo.
-
-## Lizenz
-
-MIT. Nutzt, forkt, verändert die Skills, wie ihr wollt.
