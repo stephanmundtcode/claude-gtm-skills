@@ -14,7 +14,7 @@ hunderten Clay-Tables. Kostenlos, macht damit, was ihr wollt.
    cp -r claude-gtm-skills/*/ ~/.claude/skills/
    ```
 
-2. Claude Code neu starten.
+2. Claude Code neu starten (Skills werden nur beim Start geladen).
 3. Skill per Slash-Command aufrufen, z. B. `/icp-scorer`, oder einfach beschreiben,
    was ihr wollt: Claude zieht sich den passenden Skill selbst.
 
