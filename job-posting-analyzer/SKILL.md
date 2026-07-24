@@ -79,6 +79,8 @@ Brücken-Typ: <Überbrückung / Ersatz / Ergänzung>
 - Nur echte, aktuell sichtbare Anzeigen verwenden, mit Link und Datum.
   Aggregator-Portale können Wochen hinterherhinken; im Zweifel die
   Karriereseite der Firma als Wahrheit nehmen.
+- Bereits offline genommene Anzeigen nicht als aktuelles Signal verwenden,
+  auch wenn sie noch im Cache eines Portals auftauchen.
 - Den Aufhänger nicht überdrehen: "Ich habe gesehen, Sie suchen X" ist der
   Einstieg, nicht die halbe Mail.
 - Den Ersatz-Angle ("Sie brauchen die Stelle gar nicht") nur fahren, wenn
