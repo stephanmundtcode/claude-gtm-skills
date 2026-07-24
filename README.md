@@ -22,6 +22,13 @@ Die Skills funktionieren standalone. Richtig stark werden sie zusammen mit dem
 Clay Agent Plugin (`/plugin install clay@clay-plugins`), weil Claude dann eure
 Clay-Tables direkt lesen und befüllen kann.
 
+## Warum diese 12
+
+Kein zufälliges Sammelsurium: Die drei Gruppen in der Tabelle unten
+(Research, Qualifizierung, Copy) sind der Ablauf, den ein GTM-Team von Hand
+durchläuft, bevor eine Mail rausgeht. Jeder Skill deckt eine Stufe ab und
+kann einzeln oder als Kette laufen.
+
 ## Die 12 Skills
 
 | Skill | Was er macht |
