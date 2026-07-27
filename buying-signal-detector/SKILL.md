@@ -29,6 +29,7 @@ passiert, das den eigenen Value akut macht.
 | Auslauf-Indiz beim Status quo | Agentur-Ausschreibung, Dienstleister-Bewertung | mittel |
 | Content-Aktivität zum Thema | Posts über das Problemfeld | niedrig |
 | Allgemeines Wachstum | Headcount +20 % in 12 Monaten | niedrig |
+| Website-Relaunch | neues Design, neue Positionierung sichtbar | niedrig |
 
 Die Stärke ist ein Default, kein Naturgesetz. Wenn der Input sagt, dass
 z. B. Personalwechsel historisch am besten konvertiert, wird entsprechend
