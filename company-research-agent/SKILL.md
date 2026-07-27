@@ -89,6 +89,9 @@ Was sich nicht klären ließ und wo man es herbekäme
   wird. Konzern-News sind fast nie ein brauchbares Signal für die Tochter.
 - **Widersprüchliche Zahlen** (LinkedIn sagt 80 Mitarbeiter, Website sagt
   200): beide nennen, Quelle daneben, keine stillschweigende Entscheidung.
+- **Firma kürzlich umbenannt oder umfirmiert:** alte und neue Bezeichnung
+  beide suchen, sonst fehlt die Hälfte der News und Bewertungen landet unter
+  dem falschen Namen.
 
 ## Zusammenspiel
 
