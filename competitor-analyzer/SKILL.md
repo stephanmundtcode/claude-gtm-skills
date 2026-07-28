@@ -89,6 +89,9 @@ fallen lassen, weil der Wettbewerber sie glaubwürdiger besetzt.
   nie über "wir sind besser als Ihr Team".
 - **Kaum öffentliche Informationen:** das Ergebnis ist dann dünn und wird
   auch so ausgewiesen. Keine Lücken erfinden, um die Analyse zu füllen.
+- **Wettbewerber kürzlich übernommen oder fusioniert:** Positionierung und
+  Team sind oft noch im Umbruch. Datum der Übernahme im Output nennen, die
+  Analyse gilt nur als Momentaufnahme.
 
 ## Zusammenspiel
 
